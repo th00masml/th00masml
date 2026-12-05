@@ -26,7 +26,7 @@ check at work. When a result came out negative, I left it in.
 
 Python, LangGraph, FastAPI, AWS Bedrock, Azure OpenAI. Langfuse for traces.
 
-Poland, remote. barteknawara@gmail.com## Hi there 👋
+Poland, remote. barteknawara@gmail.com
 
 <!--
 **th00masml/th00masml** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
