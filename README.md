@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Pixel-art winter night in the mountains. A terminal shows an agent saying all done while the real state is wrong, and a guard blocking the release.">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header-dark.svg" width="836" alt="Bartłomiej Nawara, PhD. I fix LLM systems that are slow or give wrong answers."></picture>
 
 I'm Bartek. I build LLM systems for companies, and most of my time
 goes into finding out where they're wrong.
@@ -7,6 +7,11 @@ Eight years in commercial ML. Banking first, NLP on financial
 documents back when BERT was new. Then consulting, close to thirty
 client projects. These days it's agents and text-to-SQL on AWS for
 a manufacturer.
+
+<a href="https://github.com/th00masml/agent-reliability-guards"><picture><source media="(prefers-color-scheme: light)" srcset="assets/agent-reliability-guards-light.svg"><img src="assets/agent-reliability-guards-dark.svg" width="416" alt="agent-reliability-guards: false success in 200 of 200 runs without a guard, 50 of 200 with one"></picture></a>
+<a href="https://github.com/th00masml/rag-claim-gate"><picture><source media="(prefers-color-scheme: light)" srcset="assets/rag-claim-gate-light.svg"><img src="assets/rag-claim-gate-dark.svg" width="416" alt="rag-claim-gate: catches an answer that changes 1000.50 to 1000.51"></picture></a>
+<a href="https://github.com/th00masml/cause-of-death-coding"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cause-of-death-coding-light.svg"><img src="assets/cause-of-death-coding-dark.svg" width="416" alt="cause-of-death-coding: dictionary 0.707, frontier LLM 0.667"></picture></a>
+<a href="https://github.com/th00masml/yadav-husain-dependency-length"><picture><source media="(prefers-color-scheme: light)" srcset="assets/yadav-husain-dependency-length-light.svg"><img src="assets/yadav-husain-dependency-length-dark.svg" width="416" alt="yadav-husain-dependency-length: two measures disagree in 26 of 26 treebanks on a weak baseline, 6 of 26 on a strong one"></picture></a>
 
 Getting a model to answer is the easy part. Putting it in front of
 a customer takes a test set built from real cases and a way to see
@@ -26,14 +31,6 @@ Most of what I build belongs to clients, so it isn't here. What is
 here is side work, usually something I wanted to check and couldn't
 check at work. When a result came out negative, I left it in.
 
-## Start here
-
-| Repo | What it checks |
-|---|---|
-| [agent-reliability-guards](https://github.com/th00masml/agent-reliability-guards) | An agent says "done" and the calendar is wrong. 200 of 200 runs without a guard, 50 of 200 with one. |
-| [rag-claim-gate](https://github.com/th00masml/rag-claim-gate) | A RAG answer against its own sources, before the user sees it. No LLM calls in the core. |
-| [cause-of-death-coding](https://github.com/th00masml/cause-of-death-coding) | Old death records, fuzzy dictionary vs LLMs. The dictionary is hard to beat on familiar terms. |
-
 Python, LangGraph, FastAPI, AWS Bedrock, Azure OpenAI. Langfuse for traces.
 
-Poland, remote. [LinkedIn](https://www.linkedin.com/in/bart%C5%82omiej-nawara-phd) · [barteknawara@gmail.com](mailto:barteknawara@gmail.com)
+[Website](https://th00masml.github.io) · [LinkedIn](https://www.linkedin.com/in/bart%C5%82omiej-nawara-phd) · [barteknawara@gmail.com](mailto:barteknawara@gmail.com)
