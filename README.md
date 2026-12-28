@@ -3,7 +3,7 @@
 I'm Bartek. I build LLM systems for companies, and most of my time
 goes into finding out where they're wrong.
 
-Eight years in commercial ML. Banking first, NLP on financial
+Ten years in commercial ML. Banking first, NLP on financial
 documents back when BERT was new. Then consulting, close to thirty
 client projects. These days it's agents and text-to-SQL on AWS for
 a manufacturer.
