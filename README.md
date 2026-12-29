@@ -13,6 +13,22 @@ a manufacturer.
 <a href="https://github.com/th00masml/cause-of-death-coding"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cause-of-death-coding-light.svg"><img src="assets/cause-of-death-coding-dark.svg" width="416" alt="cause-of-death-coding: dictionary 0.707, frontier LLM 0.667"></picture></a>
 <a href="https://github.com/th00masml/yadav-husain-dependency-length"><picture><source media="(prefers-color-scheme: light)" srcset="assets/yadav-husain-dependency-length-light.svg"><img src="assets/yadav-husain-dependency-length-dark.svg" width="416" alt="yadav-husain-dependency-length: two measures disagree in 26 of 26 treebanks on a weak baseline, 6 of 26 on a strong one"></picture></a>
 
+Also here: [driftguard](https://github.com/th00masml/driftguard), a small
+benchmark for error propagation in multi-step agents. Thirty tasks with
+hard dependencies between steps, one controlled fault injected into a tool
+observation, three defences compared on identical tasks and seeds.
+Correctness is an exact match against a precomputed answer. No LLM judge
+anywhere.
+
+Preprints, both with DOIs:
+
+- [Admittance in the symmetric Karttunen calculus: a counterexample to
+  half of Winter's Conjecture 1](https://doi.org/10.5281/zenodo.25427695)
+  (Zenodo, December 2026)
+- [Cause-of-death coding](https://doi.org/10.5281/zenodo.24834490)
+  (Zenodo, December 2026). The dictionary result on the card above comes
+  from this one.
+
 Getting a model to answer is the easy part. Putting it in front of
 a customer takes a test set built from real cases and a way to see
 what actually happened in production. That second half is the work
